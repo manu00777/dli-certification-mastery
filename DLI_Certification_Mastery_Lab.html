@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DLI Certification Mastery Lab</title>
+<style>
+:root{--bg:#0b1020;--panel:#121a2e;--panel2:#18233c;--text:#eef3ff;--muted:#9eacc8;--accent:#74e0c2;--accent2:#8ca8ff;--good:#3ddc97;--bad:#ff7885;--line:#2b3855}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#1a2c4b 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.55 Inter,system-ui,Segoe UI,Arial,sans-serif}
+header{padding:28px max(20px,calc((100% - 1180px)/2));border-bottom:1px solid var(--line);background:#0b1020dd;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+.brand{display:flex;gap:12px;align-items:center}.logo{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:grid;place-items:center;color:#081321;font-weight:900;font-size:20px}
+h1{font-size:22px;margin:0;letter-spacing:-.4px}.sub{color:var(--muted);font-size:13px}
+main{max-width:1180px;margin:28px auto;padding:0 20px}.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;margin-bottom:20px}
+.card{background:linear-gradient(150deg,#17233a,#111a2d);border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 12px 40px #0002}
+.eyebrow{color:var(--accent);font-weight:700;text-transform:uppercase;font-size:11px;letter-spacing:1.5px}
+h2{margin:6px 0 10px;font-size:24px}p{margin:8px 0;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}.stat{background:#0d172a;border:1px solid var(--line);border-radius:12px;padding:12px}.stat b{display:block;font-size:23px;color:var(--text)}.stat span{font-size:12px;color:var(--muted)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}.btn,select{border:1px solid var(--line);background:#1a2943;color:var(--text);padding:11px 14px;border-radius:10px;font:inherit;cursor:pointer}.btn.primary{background:var(--accent);color:#071b1b;border-color:transparent;font-weight:800}.btn:disabled{opacity:.4;cursor:not-allowed}.btn:hover,select:hover{filter:brightness(1.12)}
+.layout{display:grid;grid-template-columns:300px 1fr;gap:18px}.modules{max-height:740px;overflow:auto}.module{width:100%;text-align:left;background:transparent;border:1px solid transparent;border-radius:11px;padding:12px;color:var(--text);cursor:pointer;margin:3px 0}.module:hover,.module.active{background:#1b2a45;border-color:#385174}.module small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
+.quiztop{display:flex;justify-content:space-between;gap:12px;align-items:center;color:var(--muted);font-size:13px}.bar{height:7px;background:#263550;border-radius:20px;overflow:hidden;margin:12px 0 20px}.bar>i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width .2s}
+.question{font-size:19px;line-height:1.45;margin:12px 0 18px}.options{display:grid;gap:10px}.option{display:flex;gap:12px;align-items:flex-start;text-align:left;width:100%;padding:14px;border-radius:12px;border:1px solid var(--line);background:#101b30;color:var(--text);cursor:pointer}.option:hover{border-color:#7189bd}.option.selected{border-color:var(--accent2);background:#1b2b49}.option.correct{border-color:var(--good);background:#123329}.option.wrong{border-color:var(--bad);background:#3a202d}.letter{width:26px;height:26px;border-radius:8px;background:#263653;display:grid;place-items:center;font-weight:800;flex:none}
+.explain{margin-top:16px;padding:14px;border-radius:12px;background:#0c1928;border:1px solid var(--line);display:none}.explain.show{display:block}.explain b{color:var(--accent)}
+.actions{display:flex;justify-content:space-between;gap:10px;margin-top:20px;flex-wrap:wrap}.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:4px 9px;color:var(--muted);font-size:11px}
+.result{text-align:center;padding:30px 10px}.score{font-size:54px;font-weight:900;color:var(--accent);line-height:1.1}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}.muted{color:var(--muted)}.hide{display:none!important}.foot{margin:28px 0;color:var(--muted);font-size:12px;text-align:center}
+@media(max-width:850px){.hero{grid-template-columns:1fr}.layout{grid-template-columns:1fr}.modules{max-height:260px}.stats{grid-template-columns:repeat(3,1fr)}header{position:static}}
+@media(max-width:500px){.stats{grid-template-columns:1fr 1fr}.card{padding:16px}.question{font-size:17px}}
+</style></head>
+<body>
+<header><div class="brand"><div class="logo">D</div><div><h1>DLI Certification Mastery Lab</h1><div class="sub">Deep Learning • Generative AI • LLMs • NVIDIA Ecosystem</div></div></div></header>
+<main>
+<section class="hero">
+ <div class="card"><div class="eyebrow">Your exam preparation workspace</div><h2>Practice with purpose. Improve every attempt.</h2>
+ <p>Study module by module, take timed-style 50-question mock tests, review explanations and track your performance. Designed around the 12-module trainer manual and the supplied DLI question-bank themes.</p>
+ <div class="stats"><div class="stat"><b>600</b><span>Module questions</span></div><div class="stat"><b>50</b><span>Mock tests</span></div><div class="stat"><b>2,500</b><span>Mock-test question slots</span></div></div></div>
+ <div class="card"><div class="eyebrow">Progress snapshot</div><h2 id="progressPct">0%</h2><p>Correct answers across your saved attempts.</p><div class="bar"><i id="progressBar"></i></div><div class="grid2"><div class="stat"><b id="answered">0</b><span>Answered</span></div><div class="stat"><b id="best">—</b><span>Best mock score</span></div></div><div class="controls"><button class="btn" onclick="resetProgress()">Reset progress</button></div></div>
+</section>
+<div class="controls">
+ <select id="mode" onchange="modeChanged()"><option value="module">Module practice — 50 questions</option><option value="mock">Full mock test — 50 questions</option></select>
+ <select id="mockSelect" class="hide"></select>
+ <button class="btn primary" onclick="startQuiz()">Start / Restart practice</button>
+ <span class="pill">Instant feedback • Explanations • Local progress</span>
+</div>
+<div class="layout">
+ <aside class="card modules"><div class="eyebrow">Course map</div><h2 style="font-size:18px">12 learning modules</h2><div id="moduleList"></div></aside>
+ <section class="card" id="quizPanel">
+  <div id="welcome"><div class="eyebrow">Ready when you are</div><h2>Choose a module or mock test</h2><p>Select a module on the left, or switch to Full mock test and choose one of 50 tests. Each attempt contains 50 questions.</p><div class="controls"><button class="btn primary" onclick="startQuiz()">Begin now</button></div></div>
+  <div id="quiz" class="hide">
+   <div class="quiztop"><span id="qCount">Question 1 of 50</span><span id="qMeta">Module 1</span></div><div class="bar"><i id="qBar"></i></div>
+   <div class="question" id="question"></div><div class="options" id="options"></div>
+   <div class="explain" id="explain"></div>
+   <div class="actions"><button class="btn" id="prev" onclick="move(-1)">← Previous</button><div><button class="btn" onclick="skip()">Skip</button> <button class="btn primary" id="next" onclick="move(1)">Next →</button></div></div>
+  </div>
+  <div id="result" class="hide"></div>
+ </section>
+</div>
+<div class="foot">Independent study aid, not an official NVIDIA/DLI examination or a guarantee of a particular score. Always verify current exam objectives and product-version details.</div>
+</main>
+<script>
+const modules = [
+{name:"Machine Learning & Deep Learning Foundations",facts:[
+["Artificial neuron","computes a weighted sum, adds a bias and applies an activation function.","weighted sum + bias + activation","tokenizes text into subwords"],
+["Weight","is a learnable parameter that controls the influence of an input.","learnable connection strength","fixed dataset label"],
+["Bias","is a learnable offset added to the weighted input sum.","learnable offset","evaluation metric"],
+["ReLU","returns max(0,x) and is widely used in hidden layers.","max(0, x)","1/(1+e^-x)"],
+["Sigmoid","maps a real value to a range between 0 and 1.","squashes values to (0,1)","maps values to (-1,1)"],
+["Vanishing gradient","occurs when gradients shrink through repeated multiplication during backpropagation.","gradients become extremely small","the learning rate becomes exactly zero"],
+["Backpropagation","computes gradients of the loss with respect to model parameters using the chain rule.","computes parameter gradients","retrieves documents by similarity"],
+["Gradient descent","updates parameters in the direction opposite the gradient to reduce loss.","moves parameters against the gradient","adds more training examples"],
+["Epoch","is one complete pass through the training dataset.","one full pass through training data","one single inference request"],
+["Loss function","quantifies prediction error and provides the objective optimized during training.","measures model error","stores model checkpoints"]]},
+{name:"Classical ML, Validation & Dimensionality Reduction",facts:[
+["K-means","assigns samples to the nearest centroid and iteratively updates cluster centres.","clusters around centroids","predicts a continuous target by regression"],
+["Centroid","is the representative centre of a cluster, commonly computed as a mean.","cluster centre","class label"],
+["Cross-validation","repeats training and validation across different data folds to estimate generalization.","evaluates across multiple folds","uses the test set for every gradient update"],
+["Overfitting","occurs when a model fits training data too closely and performs poorly on unseen data.","memorizes training-specific patterns","cannot fit even the training examples"],
+["Underfitting","occurs when a model is too simple to capture the underlying pattern.","fails to capture important patterns","memorizes noise in training data"],
+["Generalization","is a model's ability to perform well on previously unseen data.","performance on unseen examples","training accuracy alone"],
+["PCA","projects data onto orthogonal directions that capture maximum variance.","linear variance-maximizing projection","nonlinear text generation"],
+["t-SNE","is primarily used to visualize high-dimensional data while preserving local neighbourhood structure.","low-dimensional visualization preserving local neighborhoods","supervised classification"],
+["UMAP","is a manifold-learning technique used for dimensionality reduction and visualization.","manifold-based dimensionality reduction","a model-serving API"],
+["Data leakage","happens when information unavailable at prediction time improperly enters training or evaluation.","unfair information flow into model development","a legitimate increase in training examples"]]},
+{name:"NLP Fundamentals & Embeddings",facts:[
+["Tokenization","splits text into smaller units such as words, subwords or characters.","splits text into tokens","converts text directly into sentiment labels"],
+["BPE","builds subword units by iteratively merging frequent symbol pairs.","frequent-pair subword merging","GPU memory pooling"],
+["Stemming","reduces words to crude root-like forms, sometimes producing non-dictionary strings.","heuristic word chopping","contextual sentence encoding"],
+["Lemmatization","maps a word to its dictionary base form using linguistic analysis.","dictionary base-form reduction","n-gram precision scoring"],
+["TF-IDF","weights terms using term frequency and inverse document frequency.","term frequency × inverse document frequency","position encoding"],
+["Word2Vec","learns dense static word vectors using CBOW or Skip-gram.","static dense word embeddings","a transformer inference server"],
+["Semantic embedding","represents meaning as a numerical vector so semantically related items can be compared.","meaning-bearing vector representation","a one-hot class label"],
+["Cosine similarity","measures the cosine of the angle between two vectors.","angular similarity between vectors","absolute difference between scalar labels"],
+["Named Entity Recognition","identifies and classifies entities such as people, organizations and locations in text.","detects named entities","generates the next token"],
+["BERT","is an encoder-oriented Transformer model commonly used for language understanding tasks.","bidirectional encoder representations","autoregressive decoder-only generation"]]},
+{name:"The Transformer Architecture",facts:[
+["Transformer","uses attention and feed-forward layers to process token representations.","attention-based neural architecture","a relational database"],
+["Self-attention","allows each token representation to incorporate information from other tokens in the sequence.","contextual token-to-token weighting","randomly drops input tokens"],
+["Multi-head attention","runs multiple attention projections in parallel to capture different relationships.","parallel attention heads","one scalar activation for all layers"],
+["Query vector","represents what a token is seeking when computing attention.","what a token asks for","the stored content being matched"],
+["Key vector","represents information used to match a query in attention.","what a token offers for matching","the final weighted output"],
+["Value vector","contains the information combined using attention weights.","content aggregated by attention","the position index"],
+["Positional encoding","injects token-order information into Transformer representations.","sequence position information","class imbalance correction"],
+["Feed-forward network","applies position-wise learned transformations after attention in a Transformer block.","position-wise nonlinear transformation","retrieval from an external vector store"],
+["Residual connection","adds an earlier representation to a later layer output to support information and gradient flow.","skip/addition path","randomly samples tokens"],
+["Layer normalization","normalizes activations across features for more stable optimization.","normalizes layer activations","sorts documents by relevance"]]},
+{name:"LLMs, Foundation Models & Model Families",facts:[
+["Foundation model","is a model pretrained at scale on broad data and adaptable to many downstream tasks.","broad pretrained adaptable model","a model trained for only one fixed label"],
+["Scaling laws","describe empirical relationships between model/data/compute scale and model performance.","performance trends with scale","a rule for token splitting"],
+["Autoregressive language model","predicts the next token conditioned on preceding tokens.","next-token prediction","simultaneous class clustering"],
+["GAN","pairs a generator that creates samples with a discriminator that judges real versus generated samples.","generator-versus-discriminator training","retrieval plus generation"],
+["Generator in GAN","tries to produce samples that the discriminator cannot distinguish from real data.","creates synthetic samples","labels real samples"],
+["Discriminator in GAN","tries to distinguish real training samples from generated samples.","classifies real versus generated","chooses the next token"],
+["Mamba","is a selective state-space model architecture designed for sequence modelling.","selective state-space sequence model","a vector database"],
+["Mixture of Experts","routes tokens or inputs to selected expert subnetworks rather than activating all experts equally.","conditional expert routing","averaging every class label"],
+["Context window","is the amount of token context a model can process in one input sequence.","maximum usable token context","number of GPUs in a server"],
+["Temperature","controls the sharpness of a sampling distribution; higher values generally increase diversity.","sampling randomness control","number of training epochs"]]},
+{name:"Training, Transfer Learning & Adaptation",facts:[
+["Pretraining","trains a model on a broad dataset before task-specific adaptation.","broad initial training stage","final user acceptance testing"],
+["Transfer learning","reuses representations or knowledge learned on one task for another task.","reuse of learned knowledge","discarding pretrained weights"],
+["Fine-tuning","continues training a pretrained model on task- or domain-specific data.","additional task-specific weight training","adding retrieved passages only at inference"],
+["LoRA","adapts a model using trainable low-rank matrices while keeping most base weights frozen.","low-rank parameter-efficient adaptation","full retraining of every parameter"],
+["Prompt tuning","learns prompt embeddings or soft prompts to steer a pretrained model.","learned prompt vectors","manual tokenization"],
+["Few-shot learning","uses a small number of examples to guide task performance.","learning from a few examples","training from millions of labelled samples"],
+["Data augmentation","creates additional training examples through label-preserving transformations or synthetic generation.","expands training examples","removes all duplicate rows"],
+["Data curation","selects, cleans, deduplicates and organizes high-quality data for model development.","quality-focused data selection","deploys the inference server"],
+["Catastrophic forgetting","is degradation on previously learned tasks after training on new data.","loss of prior task capability","a faster GPU transfer"],
+["Parameter-efficient fine-tuning","updates a small subset or added parameters instead of all model weights.","adapts with fewer trainable parameters","restarts training from random initialization"]]},
+{name:"Prompting Techniques",facts:[
+["Zero-shot prompting","asks a model to perform a task without providing worked examples.","task instruction without examples","task instruction with several demonstrations"],
+["Few-shot prompting","includes a small number of input-output demonstrations in the prompt without updating model weights.","in-context demonstrations","full gradient-based retraining"],
+["Chain-of-thought prompting","encourages structured intermediate reasoning for multi-step tasks.","stepwise reasoning guidance","reducing the vocabulary size"],
+["System message","sets high-level role, behaviour, constraints and response format for an assistant.","high-priority behaviour instructions","a dataset split"],
+["Prompt injection","is an attack that attempts to override instructions through untrusted input or retrieved content.","malicious instruction manipulation","ordinary model underfitting"],
+["Temperature","adjusts randomness in token sampling; lower values tend to be more deterministic.","sampling distribution control","the maximum number of input tokens"],
+["Top-p sampling","samples from the smallest set of tokens whose cumulative probability reaches p.","nucleus sampling","always selecting the single highest-probability token"],
+["Greedy decoding","selects the highest-probability next token at each generation step.","argmax token selection","random selection from all tokens"],
+["Prompt template","is a reusable structured pattern with variables for constructing model inputs.","reusable input structure","a GPU kernel"],
+["Instruction following","is the model's ability to respond according to task directions and constraints.","adherence to user task directions","a vector distance measure"]]},
+{name:"RAG, Retrieval & Orchestration Frameworks",facts:[
+["RAG","combines information retrieval with generation by supplying retrieved context to a language model.","retrieval plus grounded generation","training a model from scratch"],
+["Chunking","splits documents into coherent smaller segments for indexing and retrieval.","document segmentation","compresses neural network weights"],
+["Embedding model","maps text or other content into numerical vectors for similarity search.","content-to-vector mapping","serves REST endpoints"],
+["Vector database","stores and searches vector representations, often using nearest-neighbour methods.","vector storage and similarity search","model fine-tuning framework"],
+["Retriever","finds and ranks passages relevant to a user query.","fetches relevant context","generates final answer tokens"],
+["Reranker","reorders retrieved candidates using a more detailed relevance score.","re-scores retrieved passages","creates document embeddings from scratch"],
+["Context precision","measures how much of the retrieved context is relevant, especially among top-ranked results.","relevance of retrieved context","GPU throughput"],
+["LangChain","provides composable abstractions for building LLM applications and connecting models, prompts, tools and retrievers.","LLM application orchestration framework","a transformer architecture"],
+["LangGraph","supports stateful, graph-based orchestration of multi-step and agent workflows.","stateful graph workflow orchestration","a GPU dataframe library"],
+["Tool orchestration","allows an LLM application to select and invoke external tools or functions as part of a workflow.","controlled external function execution","a tokenizer vocabulary"]]},
+{name:"The NVIDIA Ecosystem",facts:[
+["GPU","accelerates highly parallel computations such as the matrix operations common in deep learning.","parallel compute accelerator","a text tokenizer"],
+["CPU–GPU bottleneck","occurs when data transfer or input preparation prevents the GPU from staying busy.","transfer or feeding bottleneck","a model evaluation metric"],
+["Ring All-Reduce","aggregates distributed values among workers through a ring communication pattern.","distributed gradient aggregation","single-node tokenization"],
+["RAPIDS","is a suite of GPU-accelerated data science libraries for Python.","GPU data science ecosystem","a language model family"],
+["cuDF","provides GPU DataFrame operations for data loading, filtering, joining and aggregation.","GPU DataFrame library","GPU model serving"],
+["cuML","provides GPU-accelerated machine-learning algorithms with familiar APIs.","GPU machine-learning library","model interchange format"],
+["ONNX","is an open model representation format that supports interoperability between frameworks and runtimes.","portable model format","an inference server"],
+["TensorRT","optimizes trained models for high-performance inference on NVIDIA GPUs.","GPU inference optimization SDK","a dataset curation library"],
+["Quantization","reduces numerical precision of model weights or activations to lower memory and compute costs.","lower-precision representation","increasing model parameter count"],
+["Triton Inference Server","serves models through production inference endpoints and supports features such as dynamic batching.","model inference serving platform","a model interchange format"]]},
+{name:"Evaluation & Experimentation",facts:[
+["Accuracy","is the fraction of all predictions that are correct.","correct predictions divided by all predictions","positive predictive value"],
+["Precision","is the fraction of predicted positives that are truly positive.","TP/(TP+FP)","TP/(TP+FN)"],
+["Recall","is the fraction of actual positives that are correctly identified.","TP/(TP+FN)","TP/(TP+FP)"],
+["F1 score","is the harmonic mean of precision and recall.","harmonic mean of precision and recall","arithmetic mean of all class labels"],
+["Confusion matrix","tabulates true and predicted class combinations such as TP, FP, TN and FN.","table of prediction outcomes","a matrix of word embeddings"],
+["BLEU","uses n-gram precision overlap with a brevity penalty to compare generated text with references.","n-gram precision with brevity penalty","recall-only overlap scoring"],
+["ROUGE","is a family of overlap metrics commonly used to evaluate summarization against reference text.","reference overlap, often recall-oriented","GPU inference latency"],
+["A/B testing","randomly assigns comparable users or traffic to variants and compares outcomes.","concurrent randomized variant comparison","comparing unrelated historical periods only"],
+["Human evaluation","uses people to judge qualities such as usefulness, fluency, coherence or factuality.","qualitative human assessment","GPU utilization measurement"],
+["Data split","separates training, validation and test data to support fitting, tuning and unbiased final evaluation.","distinct fit/tune/final-evaluation subsets","mixes all samples before reporting training score"]]},
+{name:"Trustworthy AI, Ethics & Safety",facts:[
+["Fairness","concerns whether system outcomes and error rates are equitable across relevant groups.","equitable treatment and outcomes","maximum token throughput"],
+["Explainability","helps people understand factors or reasoning associated with model outputs.","understandable model behaviour","automatic GPU memory allocation"],
+["Accountability","means people and organizations remain responsible for AI system impacts and decisions.","clear responsibility for outcomes","removing all human oversight"],
+["Privacy","requires appropriate protection and handling of personal or sensitive information.","protection of personal data","publishing user identifiers"],
+["Robustness","is the ability to maintain reliable behaviour under expected variation and perturbations.","resilience under changing inputs","higher model parameter count"],
+["Red teaming","deliberately probes a system to reveal vulnerabilities, unsafe behaviour and misuse paths.","adversarial safety testing","routine model compression"],
+["Hallucination","occurs when a generative model produces unsupported or fabricated information.","plausible but unsupported output","a correct citation"],
+["Guardrails","apply controls to constrain model inputs, outputs or actions to safer permitted behaviour.","safety and policy constraints","increase sampling temperature"],
+["Prompt injection defense","uses instruction isolation, input handling, permissions and output checks to reduce malicious instruction influence.","separate trusted instructions from untrusted content","place secrets in prompts"],
+["Human oversight","keeps meaningful human review or intervention for consequential AI decisions.","human review and control","fully autonomous decisions in every context"]]},
+{name:"The Data Science Workflow",facts:[
+["EDA","examines data shape, types, distributions, missing values, outliers, relationships and possible bias before modelling.","understand data before modelling","deploy the model to production"],
+["Descriptive statistics","summarize observed data using measures such as mean, median, variance and percentiles.","numerical summary of observed data","causal proof about a population"],
+["Data visualization","uses plots such as histograms, box plots and scatter plots to reveal patterns and outliers.","graphical pattern discovery","gradient computation"],
+["Missing-value analysis","identifies absent observations and informs an appropriate treatment strategy.","detect and assess null values","convert labels to predictions"],
+["Duplicate detection","finds repeated records or near-duplicate documents that can bias training or retrieval.","identify repeated examples","increase the context window"],
+["Feature engineering","creates or transforms input variables to make useful predictive information available to a model.","construct useful input features","serve model endpoints"],
+["Preprocessing","transforms raw data into a model-ready representation, for example scaling, encoding or tokenizing.","prepare data for modelling","evaluate only the final test set"],
+["Data leakage prevention","fits preprocessing transformations on training data only and applies them to validation/test data.","avoid test information contaminating training","tune using the test set repeatedly"],
+["Class imbalance","occurs when target classes have very different frequencies and can make accuracy misleading.","unequal class representation","equal class counts by definition"],
+["Model card","documents a model's intended use, limitations, evaluation and other relevant information.","structured model documentation","vector index for semantic search"]]}
+];
+const letters=["A","B","C","D"];
+let selectedModule=0, questions=[], index=0, answers={}, mode="module", activeMock=1, started=false;
+let stats=JSON.parse(localStorage.getItem("dliStats")||'{"answered":0,"correct":0,"best":0,"attempts":0}');
+function save(){localStorage.setItem("dliStats",JSON.stringify(stats));renderStats()}
+function renderStats(){let p=stats.answered?Math.round(stats.correct/stats.answered*100):0;document.getElementById("progressPct").textContent=p+"%";document.getElementById("progressBar").style.width=p+"%";document.getElementById("answered").textContent=stats.answered;document.getElementById("best").textContent=stats.attempts?stats.best+"/50":"—"}
+function resetProgress(){if(confirm("Clear all saved progress on this browser?")){stats={answered:0,correct:0,best:0,attempts:0};save()}}
+function renderModules(){let el=document.getElementById("moduleList");el.innerHTML="";modules.forEach((m,i)=>{let b=document.createElement("button");b.className="module"+(i===selectedModule?" active":"");b.innerHTML=`<b>${i+1}. ${m.name}</b><small>50 practice questions</small>`;b.onclick=()=>{selectedModule=i;renderModules();document.getElementById("mode").value="module";modeChanged()};el.appendChild(b)})}
+function modeChanged(){mode=document.getElementById("mode").value;document.getElementById("mockSelect").classList.toggle("hide",mode!=="mock")}
+function shuffle(a,seed){let x=a.slice(),s=seed>>>0;for(let i=x.length-1;i>0;i--){s=(s*1664525+1013904223)>>>0;let j=s%(i+1);[x[i],x[j]]=[x[j],x[i]]}return x}
+function buildBank(){let bank=[];modules.forEach((m,mi)=>m.facts.forEach((f,fi)=>{for(let v=0;v<5;v++){let stemTemplates=[
+`Which statement best describes ${f[0]}?`,
+`In an AI development workflow, what is the primary role of ${f[0]}?`,
+`A candidate is asked to explain ${f[0]}. Which answer is most accurate?`,
+`Which option correctly identifies the concept of ${f[0]}?`,
+`When reviewing ${m.name.toLowerCase()}, which description of ${f[0]} should you select?`
+];let distract=shuffle(m.facts.filter((z,j)=>j!==fi).map(z=>z[2]),mi*1000+fi*17+v).slice(0,3);let opts=shuffle([{t:f[2],ok:true},...distr.map(t=>({t,ok:false}))],mi*10000+fi*100+v*7);bank.push({module:mi,stem:stemTemplates[v],concept:f[0],options:opts.map(o=>o.t),correct:opts.findIndex(o=>o.ok),explain:`${f[0]} ${f[1]} Remember: ${f[2]}.`})}}));return bank}
+const BANK=buildBank();
+function startQuiz(){mode=document.getElementById("mode").value;activeMock=Number(document.getElementById("mockSelect").value||1);let chosen=mode==="module"?BANK.filter(q=>q.module===selectedModule):shuffle(BANK,activeMock*7919).slice(0,50);questions=chosen;index=0;answers={};started=true;document.getElementById("welcome").classList.add("hide");document.getElementById("result").classList.add("hide");document.getElementById("quiz").classList.remove("hide");renderQuestion()}
+function renderQuestion(){let q=questions[index];document.getElementById("qCount").textContent=`Question ${index+1} of ${questions.length}`;document.getElementById("qMeta").textContent=mode==="module"?`Module ${selectedModule+1} • ${modules[selectedModule].name}`:`Mock Test ${activeMock} • Mixed modules`;document.getElementById("qBar").style.width=((index+1)/questions.length*100)+"%";document.getElementById("question").textContent=q.stem;let box=document.getElementById("options");box.innerHTML="";q.options.forEach((o,i)=>{let b=document.createElement("button");b.className="option";if(answers[index]===i)b.classList.add("selected");b.innerHTML=`<span class="letter">${letters[i]}</span><span>${o}</span>`;b.onclick=()=>choose(i);box.appendChild(b)});let ex=document.getElementById("explain");ex.className="explain"+(answers[index]!==undefined?" show":"");ex.innerHTML=answers[index]!==undefined?`<b>${answers[index]===q.correct?"Correct ✓":"Review this concept"}</b><p>${q.explain}</p>`:"";document.getElementById("prev").disabled=index===0;document.getElementById("next").textContent=index===questions.length-1?"Finish test":"Next →"}
+function choose(i){if(answers[index]!==undefined)return;answers[index]=i;stats.answered++;if(i===questions[index].correct)stats.correct++;save();renderQuestion()}
+function move(d){if(d===1&&index===questions.length-1){finish();return}index=Math.max(0,Math.min(questions.length-1,index+d));renderQuestion()}
+function skip(){if(index===questions.length-1)finish();else{index++;renderQuestion()}}
+function finish(){let correct=questions.reduce((s,q,i)=>s+(answers[i]===q.correct?1:0),0),pct=Math.round(correct/questions.length*100);if(mode==="mock"){stats.attempts++;stats.best=Math.max(stats.best,correct);save()}document.getElementById("quiz").classList.add("hide");let r=document.getElementById("result");r.classList.remove("hide");r.innerHTML=`<div class="result"><div class="eyebrow">Attempt completed</div><div class="score">${correct}/${questions.length}</div><h2>${pct}% score</h2><p>${pct>=90?"Excellent work. Review every missed question to strengthen retention.":pct>=75?"Good progress. Revisit weak concepts and attempt another set.":"Use the explanations to rebuild the fundamentals, then try again."}</p><div class="grid2"><div class="stat"><b>${questions.length-Object.keys(answers).length}</b><span>Unanswered</span></div><div class="stat"><b>${questions.length-correct}</b><span>Incorrect or skipped</span></div></div><div class="controls" style="justify-content:center"><button class="btn primary" onclick="reviewMissed()">Review missed answers</button><button class="btn" onclick="startQuiz()">Retake / New set</button></div></div>`}
+function reviewMissed(){let missed=questions.map((q,i)=>({...q,user:answers[i]})).filter(q=>q.user!==q.correct);if(!missed.length){alert("Perfect attempt — no missed answers.");return}questions=missed.map(q=>({...q,options:q.options,correct:q.correct}));index=0;answers={};document.getElementById("result").classList.add("hide");document.getElementById("quiz").classList.remove("hide");renderQuestion()}
+function init(){renderModules();let s=document.getElementById("mockSelect");for(let i=1;i<=50;i++){let o=document.createElement("option");o.value=i;o.textContent=`Mock Test ${String(i).padStart(2,"0")}`;s.appendChild(o)}renderStats();modeChanged()}
+init();
+</script></body></html>
