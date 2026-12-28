@@ -1,0 +1,90 @@
+[
+  {
+    "title": "DLI Question Bank \u2014 100 Questions",
+    "category": "DLI Certification",
+    "description": "Four modules covering deep learning fundamentals, RAG and NVIDIA frameworks, trustworthy AI, model evaluation and applied scenarios.",
+    "path": "assets/pdf/dli/DLI_Question_Bank.pdf",
+    "type": "PDF",
+    "tags": "DLI deep learning question bank answers explanations"
+  },
+  {
+    "title": "GenAI LLM Practice Test 1",
+    "category": "Generative AI & LLM",
+    "description": "Certification practice test and review material. Use the answer explanations to identify topics for revision.",
+    "path": "assets/pdf/genai-llm/GenAI_LLM_Practice_Test_1.pdf",
+    "type": "PDF",
+    "tags": "GenAI LLM certification practice test NVIDIA model RAG inference"
+  },
+  {
+    "title": "GenAI LLM Practice Test 2",
+    "category": "Generative AI & LLM",
+    "description": "Certification practice test and review material. Use the answer explanations to identify topics for revision.",
+    "path": "assets/pdf/genai-llm/GenAI_LLM_Practice_Test_2.pdf",
+    "type": "PDF",
+    "tags": "GenAI LLM certification practice test NVIDIA model RAG inference"
+  },
+  {
+    "title": "GenAI LLM Practice Test 3",
+    "category": "Generative AI & LLM",
+    "description": "Certification practice test and review material. Use the answer explanations to identify topics for revision.",
+    "path": "assets/pdf/genai-llm/GenAI_LLM_Practice_Test_3.pdf",
+    "type": "PDF",
+    "tags": "GenAI LLM certification practice test NVIDIA model RAG inference"
+  },
+  {
+    "title": "GenAI LLM Practice Test 4",
+    "category": "Generative AI & LLM",
+    "description": "Certification practice test and review material. Use the answer explanations to identify topics for revision.",
+    "path": "assets/pdf/genai-llm/GenAI_LLM_Practice_Test_4.pdf",
+    "type": "PDF",
+    "tags": "GenAI LLM certification practice test NVIDIA model RAG inference"
+  },
+  {
+    "title": "GenAI LLM Practice Test Cohort 1",
+    "category": "Generative AI & LLM",
+    "description": "Certification practice test and review material. Use the answer explanations to identify topics for revision.",
+    "path": "assets/pdf/genai-llm/GenAI_LLM_Practice_Test_Cohort_1.pdf",
+    "type": "PDF",
+    "tags": "GenAI LLM certification practice test NVIDIA model RAG inference"
+  },
+  {
+    "title": "GenAI LLM Practice Test Cohort 2",
+    "category": "Generative AI & LLM",
+    "description": "Certification practice test and review material. Use the answer explanations to identify topics for revision.",
+    "path": "assets/pdf/genai-llm/GenAI_LLM_Practice_Test_Cohort_2.pdf",
+    "type": "PDF",
+    "tags": "GenAI LLM certification practice test NVIDIA model RAG inference"
+  },
+  {
+    "title": "GenAI LLM Final Practice Test",
+    "category": "Generative AI & LLM",
+    "description": "Certification practice test and review material. Use the answer explanations to identify topics for revision.",
+    "path": "assets/pdf/genai-llm/GenAI_LLM_Final_Practice_Test.pdf",
+    "type": "PDF",
+    "tags": "GenAI LLM certification practice test NVIDIA model RAG inference"
+  },
+  {
+    "title": "GenAI LLM Practice Test III Review",
+    "category": "Generative AI & LLM",
+    "description": "Certification practice test and review material. Use the answer explanations to identify topics for revision.",
+    "path": "assets/pdf/genai-llm/GenAI_LLM_Practice_Test_III_Review.pdf",
+    "type": "PDF",
+    "tags": "GenAI LLM certification practice test NVIDIA model RAG inference"
+  },
+  {
+    "title": "GenAI LLM Final Practice Test Review",
+    "category": "Generative AI & LLM",
+    "description": "Certification practice test and review material. Use the answer explanations to identify topics for revision.",
+    "path": "assets/pdf/genai-llm/GenAI_LLM_Final_Practice_Test_Review.pdf",
+    "type": "PDF",
+    "tags": "GenAI LLM certification practice test NVIDIA model RAG inference"
+  },
+  {
+    "title": "NVIDIA GenAI & LLM \u2014 Complete Teaching Guide",
+    "category": "NVIDIA Learning",
+    "description": "A structured teaching guide from AI and traditional ML through deep learning, LLMs, RAG, experimentation, software and trustworthy AI.",
+    "path": "guides/genai-llm-teaching-guide.html",
+    "type": "HTML Guide",
+    "tags": "NVIDIA GenAI LLM AI deep learning RAG Triton TensorRT NeMo"
+  }
+]
